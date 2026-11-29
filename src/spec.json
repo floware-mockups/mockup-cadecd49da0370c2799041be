@@ -1,0 +1,298 @@
+{
+  "title": "Registro presenze del laboratorio didattico",
+  "description": "Consultazione delle presenze, degli orari e delle attività svolte nel laboratorio di Nubi. Tutti i dati sono inventati.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Presenze",
+      "description": "Registro giornaliero delle presenze e delle attività del laboratorio.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "8"
+        },
+        {
+          "label": "Attività svolte",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Partecipante",
+        "Data",
+        "Entrata",
+        "Uscita",
+        "Attività",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Lumo",
+          "12/05/2026",
+          "09:00",
+          "10:30",
+          "Esperimenti con carta",
+          "Presente"
+        ],
+        [
+          "Vela",
+          "12/05/2026",
+          "09:05",
+          "10:30",
+          "Esperimenti con carta",
+          "Presente"
+        ],
+        [
+          "Nubi",
+          "12/05/2026",
+          "09:00",
+          "10:15",
+          "Modellazione con argilla",
+          "Presente"
+        ],
+        [
+          "Piko",
+          "12/05/2026",
+          "09:20",
+          "10:30",
+          "Esperimenti con carta",
+          "Presente"
+        ],
+        [
+          "Rima",
+          "12/05/2026",
+          "09:00",
+          "10:30",
+          "Disegno a pigmenti",
+          "Presente"
+        ],
+        [
+          "Timo",
+          "12/05/2026",
+          "09:10",
+          "10:30",
+          "Disegno a pigmenti",
+          "Presente"
+        ],
+        [
+          "Zefi",
+          "12/05/2026",
+          "—",
+          "—",
+          "—",
+          "Assente"
+        ],
+        [
+          "Miri",
+          "12/05/2026",
+          "09:00",
+          "10:30",
+          "Modellazione con argilla",
+          "Presente"
+        ]
+      ],
+      "form": [
+        "Partecipante",
+        "Data",
+        "Entrata",
+        "Uscita",
+        "Attività",
+        "Esito"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività svolte",
+      "description": "Elenco delle attività registrate durante le sessioni del laboratorio.",
+      "metrics": [
+        {
+          "label": "Attività registrate",
+          "value": "8"
+        },
+        {
+          "label": "Sessioni",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Attività",
+        "Data",
+        "Fascia oraria",
+        "Partecipanti",
+        "Materiali",
+        "Responsabile"
+      ],
+      "rows": [
+        [
+          "Esperimenti con carta",
+          "12/05/2026",
+          "09:00–10:30",
+          "3",
+          "Carta e colori",
+          "Lumo"
+        ],
+        [
+          "Modellazione con argilla",
+          "12/05/2026",
+          "09:00–10:30",
+          "2",
+          "Argilla e stecche",
+          "Vela"
+        ],
+        [
+          "Disegno a pigmenti",
+          "12/05/2026",
+          "09:00–10:30",
+          "2",
+          "Pigmenti e pennelli",
+          "Nubi"
+        ],
+        [
+          "Forme con tessere",
+          "11/05/2026",
+          "14:00–15:00",
+          "4",
+          "Tessere di legno",
+          "Piko"
+        ],
+        [
+          "Storie illustrate",
+          "11/05/2026",
+          "14:00–15:00",
+          "3",
+          "Carte illustrate",
+          "Rima"
+        ],
+        [
+          "Costruzioni leggere",
+          "10/05/2026",
+          "10:00–11:00",
+          "5",
+          "Cartoncino e spago",
+          "Timo"
+        ],
+        [
+          "Suoni e ritmo",
+          "10/05/2026",
+          "10:00–11:00",
+          "4",
+          "Strumenti sonori",
+          "Miri"
+        ],
+        [
+          "Orti in miniatura",
+          "09/05/2026",
+          "09:30–10:30",
+          "3",
+          "Semi e vasetti",
+          "Lumo"
+        ]
+      ],
+      "form": [
+        "Attività",
+        "Data",
+        "Fascia oraria",
+        "Partecipanti",
+        "Materiali",
+        "Responsabile"
+      ]
+    },
+    {
+      "id": "sessioni",
+      "title": "Sessioni",
+      "description": "Registro delle sessioni e della loro organizzazione.",
+      "metrics": [
+        {
+          "label": "Sessioni previste",
+          "value": "8"
+        },
+        {
+          "label": "Sessioni concluse",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Codice sessione",
+        "Data",
+        "Orario",
+        "Spazio",
+        "Stato",
+        "Note"
+      ],
+      "rows": [
+        [
+          "LAB-061",
+          "12/05/2026",
+          "09:00–10:30",
+          "Sala Lume",
+          "Conclusa",
+          "Attività creative"
+        ],
+        [
+          "LAB-062",
+          "12/05/2026",
+          "14:00–15:00",
+          "Sala Vela",
+          "Conclusa",
+          "Attività manuali"
+        ],
+        [
+          "LAB-063",
+          "13/05/2026",
+          "09:00–10:30",
+          "Sala Lume",
+          "Pianificata",
+          "Materiali preparati"
+        ],
+        [
+          "LAB-064",
+          "13/05/2026",
+          "14:00–15:00",
+          "Sala Nubi",
+          "Pianificata",
+          "Sessione musicale"
+        ],
+        [
+          "LAB-065",
+          "14/05/2026",
+          "09:30–10:30",
+          "Sala Vela",
+          "Pianificata",
+          "Attività con semi"
+        ],
+        [
+          "LAB-066",
+          "14/05/2026",
+          "14:00–15:00",
+          "Sala Lume",
+          "Pianificata",
+          "Carte e colori"
+        ],
+        [
+          "LAB-067",
+          "15/05/2026",
+          "09:00–10:00",
+          "Sala Nubi",
+          "Conclusa",
+          "Sessione di prova"
+        ],
+        [
+          "LAB-068",
+          "15/05/2026",
+          "14:00–15:00",
+          "Sala Vela",
+          "Conclusa",
+          "Lavoro di gruppo"
+        ]
+      ],
+      "form": [
+        "Codice sessione",
+        "Data",
+        "Orario",
+        "Spazio",
+        "Stato",
+        "Note"
+      ]
+    }
+  ]
+}
